@@ -1,0 +1,11 @@
+---
+
+services:
+  postgres:
+    image: postgres:18.3
+    environment:
+      POSTGRES_USER: pg
+      POSTGRES_PASSWORD: pg
+      POSTGRES_DB: pg
+    ports:
+      - "5432:5432"

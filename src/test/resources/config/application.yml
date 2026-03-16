@@ -1,0 +1,10 @@
+spring:
+  test:
+    database:
+      replace: none
+
+  datasource:
+    url: jdbc:tc:postgresql:18.3:///
+    hikari:
+      # https://stackoverflow.com/questions/47141176/spring-boot-psqlexception-fatal-sorry-too-many-clients-already-when-running
+      maximum-pool-size: 2
